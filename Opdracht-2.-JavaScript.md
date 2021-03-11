@@ -1,6 +1,6 @@
-Sites zonder javascript? Bestaan ze nog? 
+Sites zonder JavaScript? Bestaan ze nog? 
 
-Verschillende gebruikers hebben javacsript uit staan, of gebruiken oudere versies van browsers waar bepaalde zaken nog niet worden ondersteund. Letten websites hier nog op? 
+Verschillende gebruikers hebben JavaScript uit staan, of gebruiken oudere versies van browsers waar bepaalde zaken nog niet worden ondersteund. Letten websites hier nog op? 
 
 ## Uitzetten van JavaScript
 In de instellingen van de browser kun je JavaScript globaal of per website uitzetten. Een gedetailleerde beschrijving per browser kun je [hier](https://www.computerhope.com/issues/ch000891.htm) vinden. Voor het gemak heb ik een chrome extention waar deze optie wat meer binnen handbereik ligt en waar ik snel kan toggelen, genaamd developer tools. 
