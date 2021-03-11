@@ -1,0 +1,1 @@
+Wat gebeurt er met website als het internet niet zo snel is als wij hedendaags in Nederland gewend zijn? 
