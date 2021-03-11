@@ -26,7 +26,7 @@ Degiro, een platform waar je aandelen kunt kopen, werkt simpelweg niet wanneer J
 
 Op coinmarketcap werken basisfunctionaliteiten nog wel, je kunt wel prijzen zien van cryptomunten, maar bepaalde details als grafieken worden niet meer getoond. Ook dingen als de polls (like, dislike) werken niet meer
 
-### [Twitter](http://twitter.com)
+#### [Twitter](http://twitter.com)
 
 ![Schermopname (127)](https://user-images.githubusercontent.com/60625329/110780272-d06bd380-8264-11eb-81a4-73d43606ca42.png)
 
