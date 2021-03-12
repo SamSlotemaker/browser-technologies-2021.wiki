@@ -18,5 +18,14 @@ Facebook laadt de volledige interface in 1 keer, en toont direct 1 bericht, daar
 
 Github laadt de volledige interface in een keer, en voegt vervolgens de foto's later toe wanneer deze zijn geladen. Ook worden bijvoorbeeld uitklap menu's pas geladen wanneer er op geklikt wordt met als feedback een laad icoontje. 
 
-## Op zich vind ik dit al redelijke oplossing, vooral de manier waarop facebook het oplost vind ik prettig, geen leeg scherm maar templates van de data die komen gaat. Daarnaast is de site al wel bruikbaar omdat het eerste artikel al gelezen kan worden, en daarnaast ook het menu al direct geraadpleegd kan worden. 
+### Youtube
+
+![Schermopname (132)](https://user-images.githubusercontent.com/60625329/110937816-37f05480-8333-11eb-97c0-dc6483dbd125.png)
+
+![Schermopname (133)](https://user-images.githubusercontent.com/60625329/110937813-3757be00-8333-11eb-912b-bb565b64a7e3.png)
+
+Youtube toont eerst templates van de data die komen gaat, en toont vervolgens zo snel mogelijk de eerste 3 video's wanneer deze data binnen is, tegelijkertijd wordt vanaf dit moment het uitklapmenu beschikbaar. Als alle data binnen is wordt vervolgens de hele pagina geladen. 
+
+
+## Op zich vind ik dit al redelijke oplossingen, vooral de manier waarop facebook en youtube het oplossen vind ik prettig, geen leeg scherm maar templates van de data die komen gaat. Daarnaast is de site al wel bruikbaar omdat het eerste artikel al gelezen kan worden, en daarnaast ook het menu al direct geraadpleegd kan worden. 
 
