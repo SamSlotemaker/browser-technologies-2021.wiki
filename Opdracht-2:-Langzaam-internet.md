@@ -18,5 +18,5 @@ Facebook laadt de volledige interface in 1 keer, en toont direct 1 bericht, daar
 
 Github laadt de volledige interface in een keer, en voegt vervolgens de foto's later toe wanneer deze zijn geladen. Ook worden bijvoorbeeld uitklap menu's pas geladen wanneer er op geklikt wordt met als feedback een laad icoontje. 
 
-
+## Op zich vind ik dit al redelijke oplossing, vooral de manier waarop facebook het oplost vind ik prettig, geen leeg scherm maar templates van de data die komen gaat. Daarnaast is de site al wel bruikbaar omdat het eerste artikel al gelezen kan worden, en daarnaast ook het menu al direct geraadpleegd kan worden. 
 
