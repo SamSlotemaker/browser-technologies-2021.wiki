@@ -33,7 +33,7 @@ Op coinmarketcap werken basisfunctionaliteiten nog wel, je kunt wel prijzen zien
 Ook twitter heeft geen enkele functionaliteit wanneer JavaScript is uitgeschakeld
 
 
-### Sites die perfect lijken te werken
+### Voorbeelden van sites die perfect lijken te werken
 
 #### [Bol](http://bol.com)
 Bol.com kan nog precies waar het voor bedoeld is, producten kopen.
@@ -41,4 +41,6 @@ Bol.com kan nog precies waar het voor bedoeld is, producten kopen.
 #### [Amazon](http://amazon.nl)
 Ook amazon kan nog precies waar het voor bedoeld is, producten kopen.
 
+## Oplossingen
 
+Een oplossing van bovenstaande manieren zou bijvoorbeeld het gebruiken van de juiste html elementen zijn, een uitklap menu dat niet meer werkt zou bijvoorbeeld in de basis gewoon een simpele <select> kunnen zijn, en vervolgens met css en javascript gestyled kunnen worden naar een mooier menu. Voor een uitklap menu zouden ook dingen als <details> gebruikt kunnen worden, of gewoon een normaal menu, dat pas met javascript omgezet wordt naar een uitklap menu. 
