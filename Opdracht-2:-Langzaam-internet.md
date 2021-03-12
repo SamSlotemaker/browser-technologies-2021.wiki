@@ -27,5 +27,6 @@ Github laadt de volledige interface in een keer, en voegt vervolgens de foto's l
 Youtube toont eerst templates van de data die komen gaat, en toont vervolgens zo snel mogelijk de eerste 3 video's wanneer deze data binnen is, tegelijkertijd wordt vanaf dit moment het uitklapmenu beschikbaar. Als alle data binnen is wordt vervolgens de hele pagina geladen. 
 
 
-## Op zich vind ik dit al redelijke oplossingen, vooral de manier waarop facebook en youtube het oplossen vind ik prettig, geen leeg scherm maar templates van de data die komen gaat. Daarnaast is de site al wel bruikbaar omdat het eerste artikel al gelezen kan worden, en daarnaast ook het menu al direct geraadpleegd kan worden. 
+## Oplossingen
+Op zich vind ik dit al redelijke oplossingen, vooral de manier waarop facebook en youtube het oplossen vind ik prettig, geen leeg scherm maar templates van de data die komen gaat. Daarnaast is de site al wel bruikbaar omdat het eerste artikel al gelezen kan worden, en daarnaast ook het menu al direct geraadpleegd kan worden. 
 
